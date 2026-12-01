@@ -61,7 +61,7 @@ def rag_answer(question: str) -> str:
 
     # TODO check the format of what came back: if you asked for a
     # TODO number, make sure you got one, and strip any stray prose.
-    return reply.strip()
+    return "testing"
 
 
 def rag_answer_batch(questions: list[str]) -> list[str]:
