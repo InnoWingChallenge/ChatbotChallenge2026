@@ -2,6 +2,8 @@
 
 Materials for the InnoWing Chatbot Challenge — building a retrieval-augmented
 (RAG) chatbot about the Tam Wing Fan Innovation Wing.
+## Setup guide
+You may find the guide on [notion](https://open-asteroid-818.notion.site/Chatbot-Challenge-Setup-Guide-357a704179af8055b3cbff266e15350e).
 
 ## 👉 Start here: [`submission_repo/`](submission_repo/)
 
